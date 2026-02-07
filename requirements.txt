@@ -1,0 +1,9 @@
+streamlit
+streamlit-drawable-canvas
+tensorflow
+numpy
+matplotlib
+seaborn
+opencv-python
+scikit-learn
+pandas
